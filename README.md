@@ -530,7 +530,7 @@ Phase 8  ██░░░░░░░░  Deployment & Documentation             
 
 | Name | Role | ID |
 |---|---|---|
-| **Anurag Singh** | Backend Development & System Analysis | 12515990006 |
+| **Anurag Singh** | Frontend Development & UI Design | 12515990006 |
 | **Arpita Raj** | Frontend Development & UI Design | 12515990007 |
 | **Harshita Nagpal** | Frontend Development & Documentation | 12515990016 |
 | **Naman Singh** | Backend Development & Testing | 12515990024 |
